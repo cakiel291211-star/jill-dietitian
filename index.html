@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dietitian Jill Fitness Class | Kelas Pemakanan & Coaching Kecergasan</title>
+  <meta
+    name="description"
+    content="Laman rasmi Dietitian Jill Fitness Class — sertai kelas pemakanan klinikal, bimbingan kecergasan, dan tempah slot coaching online atau fizikal anda hari ini."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement Bar -->
+  <div class="top-banner" role="region" aria-label="Promosi semasa">
+    <div class="container top-banner__inner">
+      <p>
+        <span class="badge-dot" aria-hidden="true"></span>
+        Pendaftaran Sesi Baharu Dibuka! Gunakan kod <strong>JILLFIT10</strong> untuk diskaun 10% tempahan pertama.
+      </p>
+      <a href="#tempahan" class="top-banner__link">Tempah Slot Sekarang →</a>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrapper">
+      <a href="#utama" class="brand" aria-label="Dietitian Jill Fitness Class">
+        <span class="brand__mark" aria-hidden="true">DJ</span>
+        <span class="brand__text">
+          <strong>Dietitian Jill</strong>
+          <small>Fitness Class &amp; Nutrition</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+        <a href="#teras">5 Teras</a>
+        <a href="#kelas">Kelas &amp; Program</a>
+        <a href="#jadual">Jadual</a>
+        <a href="#kalkulator">Kalkulator Kalori</a>
+        <a href="#pakej">Pakej</a>
+        <a href="#tentang">Tentang Jill</a>
+        <a href="#tempahan">Tempah Kelas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-ghost btn-bookings" id="openMyBookingsBtn" aria-label="Lihat tempahan saya">
+          <span>Tempahan Saya</span>
+          <span class="booking-count" id="bookingCountBadge">0</span>
+        </button>
+        <a href="#tempahan" class="btn btn-primary">Tempah Kelas</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="navLinks"
+          aria-label="Buka menu navigasi"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Signature 5-Panel Editorial Collage -->
+    <section class="hero" id="utama">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow">
+            <span class="eyebrow__pill">Dietitian Bertauliah &amp; Jurulatih Kecergasan</span>
+          </div>
+          <h1 class="hero__title">
+            Bina Badan Sihat Secara <span class="text-accent">Seimbang</span>, Ilmu Pemakanan &amp; Latihan Terpandu.
+          </h1>
+          <p class="hero__subtitle">
+            Selamat datang ke <strong>Dietitian Jill Fitness Class</strong>. Kami menggabungkan sains pemakanan klinikal, bimbingan senaman kekuatan &amp; kardio, hidrasi, serta pemulihan tidur — supaya anda boleh mencapai berat dan tenaga ideal tanpa diet ekstrem.
+          </p>
+
+          <div class="hero__cta">
+            <a href="#tempahan" class="btn btn-primary btn-lg">Tempah Kelas Sekarang</a>
+            <a href="#kelas" class="btn btn-outline btn-lg">Terokai Semua Kelas</a>
+          </div>
+
+          <div class="hero__metrics" aria-label="Statistik pencapaian">
+            <div class="metric-card">
+              <strong>500+</strong>
+              <span>Peserta Dibimbing</span>
+            </div>
+            <div class="metric-card">
+              <strong>6 Program</strong>
+              <span>Pemakanan &amp; Coaching</span>
+            </div>
+            <div class="metric-card">
+              <strong>4.9 / 5.0</strong>
+              <span>Kepuasan Peserta</span>
+            </div>
+          </div>
+
+          <div class="hero__pillars-hint">
+            <span>Klik mana-mana foto di kolaj untuk lihat kelas berkaitan:</span>
+            <div class="pillar-chips" id="heroPillarChips">
+              <button type="button" class="chip" data-pillar-target="cardio">Kardio</button>
+              <button type="button" class="chip" data-pillar-target="hydration">Hidrasi</button>
+              <button type="button" class="chip" data-pillar-target="nutrition">Pemakanan</button>
+              <button type="button" class="chip" data-pillar-target="strength">Kekuatan</button>
+              <button type="button" class="chip" data-pillar-target="recovery">Pemulihan</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signature 5-Panel Angled Collage inspired by the uploaded design -->
+        <div class="hero__visual">
+          <div class="collage-frame" aria-label="Kolaj 5 Teras Dietitian Jill Fitness Class">
+            <div class="collage-grid">
+              <!-- Top-left: Cardio -->
+              <button
+                type="button"
+                class="collage-tile tile-cardio"
+                data-pillar-select="cardio"
+                aria-label="Teras Kardio dan Stamina"
+              >
+                <img src="assets/pillar-cardio.jpg" alt="Wanita berlari waktu matahari terbit di tepi tasik" />
+                <div class="tile-overlay">
+                  <span class="tile-tag">01 · Kardio &amp; Stamina</span>
+                  <strong>Cardio Sunrise &amp; Zon Jantung</strong>
+                </div>
+              </button>
+
+              <!-- Top-right: Hydration -->
+              <button
+                type="button"
+                class="collage-tile tile-hydration"
+                data-pillar-select="hydration"
+                aria-label="Teras Hidrasi Optimal"
+              >
+                <img src="assets/pillar-hydration.jpg" alt="Wanita minum air bersih selepas bersenam" />
+                <div class="tile-overlay">
+                  <span class="tile-tag">02 · Hidrasi Optimal</span>
+                  <strong>Strategi Air &amp; Elektrolit</strong>
+                </div>
+              </button>
+
+              <!-- Middle-right: Nutrition -->
+              <button
+                type="button"
+                class="collage-tile tile-nutrition"
+                data-pillar-select="nutrition"
+                aria-label="Teras Pemakanan Klinikal"
+              >
+                <img src="assets/pillar-nutrition.jpg" alt="Mangkuk makanan sihat ayam panggang quinoa avokado keledek dan bayam" />
+                <div class="tile-overlay">
+                  <span class="tile-tag">03 · Pemakanan Seimbang</span>
+                  <strong>Bengkel Makro &amp; Meal Prep</strong>
+                </div>
+              </button>
+
+              <!-- Bottom-left: Strength -->
+              <button
+                type="button"
+                class="collage-tile tile-strength"
+                data-pillar-select="strength"
+                aria-label="Teras Latihan Kekuatan"
+              >
+                <img src="assets/pillar-strength.jpg" alt="Wanita melakukan latihan kekuatan dumbbell di gim" />
+                <div class="tile-overlay">
+                  <span class="tile-tag">04 · Latihan Kekuatan</span>
+                  <strong>Full-Body Strength Coaching</strong>
+                </div>
+              </button>
+
+              <!-- Bottom-right: Recovery -->
+              <button
+                type="button"
+                class="collage-tile tile-recovery"
+                data-pillar-select="recovery"
+                aria-label="Teras Pemulihan dan Tidur"
+              >
+                <img src="assets/pillar-recovery.jpg" alt="Wanita tidur lena dengan jam loceng di sisi katil" />
+                <div class="tile-overlay">
+                  <span class="tile-tag">05 · Pemulihan &amp; Tidur</span>
+                  <strong>Rehat Otot &amp; Kawalan Kortisol</strong>
+                </div>
+              </button>
+            </div>
+
+            <!-- Floating Interactive Pillar Spotlight -->
+            <div class="collage-spotlight" id="collageSpotlight" aria-live="polite">
+              <span class="spotlight-kicker" id="spotlightKicker">Teras 03 · Pemakanan</span>
+              <p id="spotlightText">Pelajari susunan pinggan makro sebenar dengan menu harian Malaysia tanpa berlapar.</p>
+              <a href="#kelas" class="spotlight-action" id="spotlightLink">Lihat Kelas Berkaitan →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Kelebihan bimbingan kami">
+      <div class="container trust-strip__grid">
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">🥗</span>
+          <div>
+            <strong>Berasaskan Bukti Klinikal</strong>
+            <p>Disusun oleh Dietitian berdaftar, bukan mitos diet.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">🏋️‍♀️</span>
+          <div>
+            <strong>Kumpulan Kecil &amp; Fokus</strong>
+            <p>Postur &amp; teknik dipantau rapi untuk elak kecederaan.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">💻</span>
+          <div>
+            <strong>Fleksibel Online &amp; Studio</strong>
+            <p>Sertai dari rumah melalui Zoom Live atau di studio.</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <span class="trust-icon" aria-hidden="true">📋</span>
+          <div>
+            <strong>Nota &amp; Pelan Makan Disertakan</strong>
+            <p>Setiap kelas hadir dengan panduan PDF &amp; semakan kemajuan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Pillars Holistic Philosophy Section -->
+    <section class="section pillars-section" id="teras">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Metodologi Eksklusif</span>
+          <h2>5 Teras Keseimbangan dalam Setiap Kelas Kami</h2>
+          <p>
+            Seperti kolaj gaya hidup sihat kami, transformasi yang berkekalan memerlukan kesemua 5 elemen ini bergerak seiring — bukan sekadar bersenam keras atau menahan lapar.
+          </p>
+        </div>
+
+        <div class="pillars-showcase">
+          <div class="pillars-tabs" role="tablist" aria-label="Pilih Teras Kesihatan" id="pillarTabs">
+            <!-- Populated and interactive via JS + semantic fallback -->
+          </div>
+          <div class="pillar-detail-card" id="pillarDetailCard" role="tabpanel">
+            <!-- Dynamic detail populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Class Catalog Section -->
+    <section class="section classes-section" id="kelas">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <span class="section-tag">Promosi Program Semasa</span>
+            <h2>Kelas Pemakanan &amp; Coaching Kecergasan</h2>
+            <p>
+              Pilih kelas yang sesuai dengan tahap dan matlamat anda. Klik <strong>Lihat Silibus</strong> untuk butiran modul atau terus <strong>Tempah Slot</strong>.
+            </p>
+          </div>
+          <div class="filter-bar" aria-label="Penapis kelas">
+            <div class="filter-group" id="categoryFilters" role="group" aria-label="Kategori kelas">
+              <button type="button" class="filter-btn active" data-category="all">Semua</button>
+              <button type="button" class="filter-btn" data-category="pemakanan">Kelas Pemakanan</button>
+              <button type="button" class="filter-btn" data-category="kecergasan">Coaching Kecergasan</button>
+              <button type="button" class="filter-btn" data-category="gabungan">Program Gabungan</button>
+              <button type="button" class="filter-btn" data-category="personal">1-on-1 Eksklusif</button>
+            </div>
+            <div class="format-select-wrap">
+              <label for="formatFilter" class="sr-only">Mod Kehadiran</label>
+              <select id="formatFilter" class="select-control">
+                <option value="all">Semua Mod (Online &amp; Fizikal)</option>
+                <option value="Online">Online (Zoom Live)</option>
+                <option value="Fizikal">Fizikal (Studio / Outdoor)</option>
+                <option value="Hybrid">Hybrid (Online + Fizikal)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="classes-grid" id="classesGrid">
+          <!-- Rendered dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Weekly Schedule Section -->
+    <section class="section schedule-section" id="jadual">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Sesi Akan Datang</span>
+          <h2>Jadual Kelas Mingguan &amp; Baki Slot</h2>
+          <p>
+            Pilih hari untuk menyemak masa sesi langsung bersama Dietitian Jill. Klik <strong>Pilih Slot Ini</strong> untuk mengisi borang tempahan secara automatik.
+          </p>
+        </div>
+
+        <div class="schedule-days" id="scheduleDayTabs" role="tablist" aria-label="Tapis mengikut hari">
+          <button type="button" class="day-btn active" data-day="all">Semua Hari</button>
+          <button type="button" class="day-btn" data-day="Isnin">Isnin</button>
+          <button type="button" class="day-btn" data-day="Rabu">Rabu</button>
+          <button type="button" class="day-btn" data-day="Khamis">Khamis</button>
+          <button type="button" class="day-btn" data-day="Sabtu">Sabtu</button>
+          <button type="button" class="day-btn" data-day="Ahad">Ahad</button>
+        </div>
+
+        <div class="schedule-list" id="scheduleList">
+          <!-- Rendered dynamically from app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Nutrition & Hydration Calculator -->
+    <section class="section calculator-section" id="kalkulator">
+      <div class="container calculator-grid">
+        <div class="calculator-intro">
+          <span class="section-tag">Alat Percuma Peserta</span>
+          <h2>Semak Keperluan Kalori, Makro &amp; Air Harian Anda</h2>
+          <p>
+            Tidak pasti kelas mana yang paling sesuai? Masukkan maklumat asas anda untuk mendapatkan anggaran sasaran harian serta cadangan kelas Dietitian Jill yang tepat.
+          </p>
+
+          <form class="calc-form" id="macroCalcForm">
+            <div class="form-row-2">
+              <div class="field">
+                <label for="calcGender">Jantina</label>
+                <select id="calcGender" required>
+                  <option value="female">Wanita</option>
+                  <option value="male">Lelaki</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="calcAge">Umur (tahun)</label>
+                <input type="number" id="calcAge" min="16" max="75" value="29" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="calcWeight">Berat Badan (kg)</label>
+                <input type="number" id="calcWeight" min="35" max="200" step="0.5" value="62" required />
+              </div>
+              <div class="field">
+                <label for="calcHeight">Ketinggian (cm)</label>
+                <input type="number" id="calcHeight" min="130" max="220" value="160" required />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field">
+                <label for="calcActivity">Tahap Aktiviti Semasa</label>
+                <select id="calcActivity">
+                  <option value="1.2">Kurang Aktif (Kerja Pejabat)</option>
+                  <option value="1.375" selected>Aktif Ringan (1–3x seminggu)</option>
+                  <option value="1.55">Aktif Sederhana (3–5x seminggu)</option>
+                  <option value="1.725">Sangat Aktif (6–7x seminggu)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="calcGoal">Matlamat Utama</label>
+                <select id="calcGoal">
+                  <option value="loss">Turunkan Lemak / Berat Badan</option>
+                  <option value="maintain">Kekal Sihat &amp; Bertenaga</option>
+                  <option value="gain">Bina Otot &amp; Ton Badan</option>
+                </select>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Kira Profil Pemakanan Saya</button>
+          </form>
+        </div>
+
+        <div class="calc-result-card" id="calcResultCard" aria-live="polite">
+          <!-- Populated dynamically on load & submit -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section packages-section" id="pakej">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Pelaburan Kesihatan</span>
+          <h2>Pakej Kelas &amp; Bimbingan Fleksibel</h2>
+          <p>
+            Mula dengan satu sesi percubaan atau jimat lebih banyak dengan pakej bulanan dan bimbingan 8 minggu.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card">
+            <div class="package-card__head">
+              <span class="package-tier">Fleksibel</span>
+              <h3>Pas Kelas Tunggal (Drop-In)</h3>
+              <p class="package-desc">Sesuai untuk peserta baharu yang ingin merasai suasana kelas pemakanan atau senaman terlebih dahulu.</p>
+            </div>
+            <div class="package-price">
+              <span class="currency">RM</span>
+              <strong>45–89</strong>
+              <span class="per">/ sesi</span>
+            </div>
+            <ul class="package-features">
+              <li>Akses penuh 1 sesi kelas pilihan (Online / Studio)</li>
+              <li>Semakan teknik &amp; soal jawab secara langsung</li>
+              <li>Nota ringkasan PDF &amp; senarai semak hidrasi</li>
+              <li>Rakaman ulangan selama 7 hari (kelas online)</li>
+            </ul>
+            <a href="#tempahan" class="btn btn-outline btn-full package-select-btn" data-package-class="strength-toning">
+              Pilih Pas Drop-In
+            </a>
+          </article>
+
+          <article class="package-card package-card--featured">
+            <div class="package-ribbon">Paling Popular</div>
+            <div class="package-card__head">
+              <span class="package-tier">Transformasi Menyeluruh</span>
+              <h3>8-Week Body Recomposition</h3>
+              <p class="package-desc">Gabungan lengkap kelas pemakanan mingguan + 2x coaching senaman seminggu + pemantauan Dietitian.</p>
+            </div>
+            <div class="package-price">
+              <span class="currency">RM</span>
+              <strong>399</strong>
+              <span class="per">/ 8 minggu</span>
+            </div>
+            <ul class="package-features">
+              <li>16 sesi latihan kekuatan &amp; kardio terpandu</li>
+              <li>4 bengkel pemakanan + pelan menu Malaysia 1,400–2,000 kcal</li>
+              <li>Semakan diari makanan &amp; berat mingguan</li>
+              <li>Grup sokongan WhatsApp eksklusif bersama Jill</li>
+              <li>Panduan pemulihan tidur &amp; pengurusan cravings</li>
+            </ul>
+            <a href="#tempahan" class="btn btn-primary btn-full package-select-btn" data-package-class="recomp-8weeks">
+              Tempah Program 8 Minggu
+            </a>
+          </article>
+
+          <article class="package-card">
+            <div class="package-card__head">
+              <span class="package-tier">Eksklusif &amp; Khusus</span>
+              <h3>VIP 1-on-1 Dietitian Coaching</h3>
+              <p class="package-desc">Pelan pemakanan klinikal &amp; jadual senaman khas mengikut rekod kesihatan, jadual kerja, dan citarasa anda.</p>
+            </div>
+            <div class="package-price">
+              <span class="currency">RM</span>
+              <strong>180</strong>
+              <span class="per">/ sesi 75m</span>
+            </div>
+            <ul class="package-features">
+              <li>Analisis komposisi badan &amp; sejarah pemakanan terperinci</li>
+              <li>Pelan makan peribadi (mesra PCOS, gastrik, atau atlet)</li>
+              <li>Rutin senaman rumah/gim tersuai mengikut peralatan anda</li>
+              <li>Susulan WhatsApp 14 hari selepas sesi</li>
+            </ul>
+            <a href="#tempahan" class="btn btn-outline btn-full package-select-btn" data-package-class="vip-1on1">
+              Tempah Sesi 1-on-1
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Dietitian Jill & Testimonials -->
+    <section class="section about-section" id="tentang">
+      <div class="container about-grid">
+        <div class="about-photo-wrap">
+          <div class="about-photo-frame">
+            <img src="assets/coach-jill.jpg" alt="Dietitian Jill di studio bimbingan pemakanan dan kecergasan" />
+          </div>
+          <div class="about-floating-card">
+            <strong>6+ Tahun Pengalaman</strong>
+            <span>Ijazah Sarjana Muda Dietetik · Jurulatih Kecergasan Bertauliah</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-tag">Kenali Jurulatih &amp; Dietitian Anda</span>
+          <h2>Hai, Saya Jill — Dietitian &amp; Fitness Coach Anda.</h2>
+          <p class="about-lead">
+            Misi saya mudah: membantu rakyat Malaysia menikmati makanan tempatan dengan bijak sambil membina tubuh yang kuat, cergas, dan bebas daripada kitaran diet yo-yo.
+          </p>
+          <p>
+            Ramai peserta datang kepada saya kerana keliru dengan maklumat pemakanan yang bercanggah di media sosial. Dalam setiap kelas <strong>Dietitian Jill Fitness Class</strong>, anda bukan sahaja berpeluh dengan teknik senaman yang betul — anda juga belajar <em>kenapa</em> dan <em>bagaimana</em> tubuh anda bertindak balas terhadap karbohidrat, protein, air, dan tidur berkualiti.
+          </p>
+
+          <div class="credentials-list">
+            <div class="credential-item">
+              <strong>Pendekatan Realistik</strong>
+              <span>Tiada larangan nasi atau suplemen mahal — fokus makanan sebenar.</span>
+            </div>
+            <div class="credential-item">
+              <strong>Mesra Pemula Hingga Aktif</strong>
+              <span>Setiap gerakan mempunyai variasi impak rendah dan tahap cabaran.</span>
+            </div>
+          </div>
+
+          <!-- Testimonials Carousel/Grid -->
+          <div class="testimonials-mini" aria-label="Testimoni peserta">
+            <blockquote class="testimonial-box">
+              <p>“Kelas Meal Prep &amp; Strength Jill sangat praktikal! Dalam 8 minggu saya turun 5.4 kg tapi masih makan nasi berlauk setiap hari. Sakit lutut pun berkurang sebab teknik squat dibetulkan.”</p>
+              <footer>— <strong>Nurul Aina, 32</strong> · Peserta Program 8 Minggu</footer>
+            </blockquote>
+            <blockquote class="testimonial-box">
+              <p>“Gabungan ilmu dietitian dan fitness coach dalam satu kelas memang berbaloi. Dulu saya takut angkat dumbbell, sekarang dah konsisten 3 kali seminggu dan tidur jauh lebih lena.”</p>
+              <footer>— <strong>Melissa Tan, 28</strong> · Kelas Strength &amp; Nutrition</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Booking Studio Section -->
+    <section class="section booking-section" id="tempahan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tempahan Pantas &amp; Terperinci</span>
+          <h2>Tempah Kelas Anda Bersama Dietitian Jill</h2>
+          <p>
+            Lengkapkan butiran di bawah untuk mengunci slot anda. Anda akan menerima Pas Tempahan Digital serta pilihan hantar terus ke WhatsApp untuk pengesahan pantas.
+          </p>
+        </div>
+
+        <div class="booking-layout">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-step">
+              <div class="form-step__head">
+                <span class="step-num">1</span>
+                <h3>Pilih Kelas, Tarikh &amp; Mod Kehadiran</h3>
+              </div>
+
+              <div class="field">
+                <label for="bookingClass">Kelas / Program Pilihan <span class="req">*</span></label>
+                <select id="bookingClass" name="bookingClass" required>
+                  <!-- Populated by JS -->
+                </select>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="bookingSlot">Tarikh &amp; Slot Masa Tersedia <span class="req">*</span></label>
+                  <select id="bookingSlot" name="bookingSlot" required>
+                    <!-- Populated dynamically based on selected class -->
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="bookingMode">Mod Kehadiran <span class="req">*</span></label>
+                  <select id="bookingMode" name="bookingMode" required>
+                    <option value="Online (Zoom Live)">Online (Zoom Live)</option>
+                    <option value="Fizikal (Studio Jill, KL)">Fizikal (Studio Jill, KL)</option>
+                    <option value="Outdoor (Taman Tasik)">Outdoor (Taman Tasik)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="bookingPax">Bilangan Peserta</label>
+                  <select id="bookingPax" name="bookingPax">
+                    <option value="1">1 Peserta (Individu)</option>
+                    <option value="2">2 Peserta (Duo · Diskaun 5%)</option>
+                    <option value="3">3 Peserta (Kumpulan · Diskaun 10%)</option>
+                    <option value="4">4 Peserta (Kumpulan · Diskaun 10%)</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="promoCode">Kod Promo (Pilihan)</label>
+                  <div class="promo-input-group">
+                    <input type="text" id="promoCode" name="promoCode" placeholder="Contoh: JILLFIT10" />
+                    <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Guna</button>
+                  </div>
+                  <small class="field-hint" id="promoMessage">Cuba kod <code>JILLFIT10</code> untuk diskaun 10%.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-step">
+              <div class="form-step__head">
+                <span class="step-num">2</span>
+                <h3>Maklumat Peserta &amp; Keperluan Pemakanan</h3>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="participantName">Nama Penuh <span class="req">*</span></label>
+                  <input type="text" id="participantName" name="participantName" placeholder="Contoh: Farah Nadia binti Razak" required />
+                </div>
+                <div class="field">
+                  <label for="participantPhone">No. WhatsApp <span class="req">*</span></label>
+                  <input type="tel" id="participantPhone" name="participantPhone" placeholder="Contoh: 012-345 6789" required />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="participantEmail">Alamat Emel <span class="req">*</span></label>
+                  <input type="email" id="participantEmail" name="participantEmail" placeholder="nama@emel.com" required />
+                </div>
+                <div class="field">
+                  <label for="fitnessLevel">Tahap Kecergasan Semasa</label>
+                  <select id="fitnessLevel" name="fitnessLevel">
+                    <option value="Pemula (Baru mula / lama tidak bersenam)">Pemula (Baru mula / lama tidak bersenam)</option>
+                    <option value="Pertengahan (Aktif 1-2x seminggu)">Pertengahan (Aktif 1–2x seminggu)</option>
+                    <option value="Aktif (Bersenam 3x+ seminggu)">Aktif (Bersenam 3x+ seminggu)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="participantGoal">Matlamat &amp; Nota Kesihatan / Alahan (Pilihan)</label>
+                <textarea
+                  id="participantGoal"
+                  name="participantGoal"
+                  rows="3"
+                  placeholder="Nyatakan matlamat (contoh: turun 5kg, bina otot teras) atau sebarang kekangan seperti sakit lutut, gastrik, alahan makanan laut..."
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-error-banner" id="bookingErrorBanner" role="alert" hidden></div>
+
+            <div class="booking-submit-row">
+              <button type="submit" class="btn btn-primary btn-lg btn-full">
+                Sahkan Tempahan &amp; Dapatkan Pas Kelas
+              </button>
+              <p class="booking-reassurance">
+                Tiada caj automatik dikenakan di laman ini — pas tempahan mengunci slot anda dan membolehkan pengesahan bayaran terus dengan pasukan Dietitian Jill.
+              </p>
+            </div>
+          </form>
+
+          <!-- Live Booking Summary Sidebar -->
+          <aside class="booking-summary" aria-label="Ringkasan tempahan langsung">
+            <div class="summary-card">
+              <div class="summary-card__header">
+                <span class="summary-badge">Ringkasan Langsung</span>
+                <h3 id="summaryClassTitle">Pilih Kelas</h3>
+                <p id="summaryClassMeta">Butiran kelas akan dipaparkan di sini.</p>
+              </div>
+
+              <dl class="summary-details">
+                <div>
+                  <dt>Slot Dipilih</dt>
+                  <dd id="summarySlot">-</dd>
+                </div>
+                <div>
+                  <dt>Mod Kehadiran</dt>
+                  <dd id="summaryMode">-</dd>
+                </div>
+                <div>
+                  <dt>Bilangan Peserta</dt>
+                  <dd id="summaryPax">1 Peserta</dd>
+                </div>
+                <div>
+                  <dt>Yuran Asas</dt>
+                  <dd id="summarySubtotal">RM 0</dd>
+                </div>
+                <div id="summaryDiscountRow" hidden>
+                  <dt>Diskaun</dt>
+                  <dd class="text-green" id="summaryDiscount">- RM 0</dd>
+                </div>
+              </dl>
+
+              <div class="summary-total">
+                <span>Anggaran Jumlah</span>
+                <strong id="summaryTotal">RM 0</strong>
+              </div>
+
+              <div class="summary-prep">
+                <h4>Persediaan Sebelum Kelas</h4>
+                <ul id="summaryPrepList">
+                  <li>Sediakan botol air minimum 500ml.</li>
+                  <li>Pakaian sukan selesa &amp; kasut sokongan.</li>
+                </ul>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="soalan">
+      <div class="container faq-container">
+        <div class="section-header">
+          <span class="section-tag">Soalan Lazim</span>
+          <h2>Maklumat Tambahan Sebelum Mendaftar</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" open>
+            <summary>Adakah kelas ini sesuai untuk peserta yang baru mula bersenam?</summary>
+            <p>Ya, sangat sesuai! Setiap sesi coaching mempunyai pilihan gerakan berimpak rendah (beginner modification) dan Dietitian Jill akan menyesuaikan beban atau rentak mengikut tahap kecergasan anda.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apakah peralatan yang diperlukan jika menyertai kelas Online Zoom?</summary>
+            <p>Anda hanya perlukan tikar senaman (yoga mat), ruang sekitar 2×2 meter, sepasang dumbbell ringan/sederhana (2–5kg) atau dua botol air penuh sebagai ganti beban, serta sambungan internet stabil.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Adakah saya perlu berhenti makan nasi atau makanan kegemaran?</summary>
+            <p>Tidak sama sekali. Sebagai Dietitian bertauliah, Jill mengajar konsep kawalan porsi, pembahagian makro, dan susunan waktu makan yang realistik supaya anda boleh mengekalkan hasil jangka panjang.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bagaimana jika saya tidak sempat hadir pada slot yang ditempah?</summary>
+            <p>Peserta boleh menukar slot ke hari lain (reschedule) sekurang-kurangnya 12 jam sebelum kelas bermula, atau menonton rakaman ulangan bagi kelas pemakanan dan coaching online.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#utama" class="brand brand--light">
+          <span class="brand__mark" aria-hidden="true">DJ</span>
+          <span class="brand__text">
+            <strong>Dietitian Jill</strong>
+            <small>Fitness Class &amp; Nutrition</small>
+          </span>
+        </a>
+        <p>
+          Membimbing anda membina kesihatan menyeluruh melalui 5 teras utama: Pemakanan Klinikal, Kekuatan, Kardio, Hidrasi, dan Pemulihan Berkualiti.
+        </p>
+      </div>
+
+      <div>
+        <h4>Pautan Pantas</h4>
+        <ul class="footer-links">
+          <li><a href="#teras">5 Teras Kesihatan</a></li>
+          <li><a href="#kelas">Katalog Kelas</a></li>
+          <li><a href="#jadual">Jadual Mingguan</a></li>
+          <li><a href="#kalkulator">Kalkulator Kalori</a></li>
+          <li><a href="#tempahan">Tempah Kelas</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Lokasi &amp; Waktu Operasi</h4>
+        <ul class="footer-info">
+          <li>Studio Dietitian Jill, Solaris Dutamas / Publika, Kuala Lumpur</li>
+          <li>Sesi Online: Seluruh Malaysia &amp; Singapura (Zoom Live)</li>
+          <li>Isnin – Ahad: 7:00 Pagi – 9:30 Malam</li>
+          <li>WhatsApp: +60 12-884 2026</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear">2026</span> Dietitian Jill Fitness Class. Hak Cipta Terpelihara.</p>
+      <p>Dibina untuk komuniti sihat &amp; bertenaga.</p>
+    </div>
+  </footer>
+
+  <!-- Class Detail / Syllabus Modal -->
+  <div class="modal-backdrop" id="classModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalClassTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeClassModal" aria-label="Tutup paparan butiran">✕</button>
+      <div class="modal-body" id="classModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Booking Confirmation Modal -->
+  <div class="modal-backdrop" id="confirmModal" hidden role="dialog" aria-modal="true" aria-labelledby="confirmModalTitle">
+    <div class="modal-card modal-card--confirm">
+      <button type="button" class="modal-close" id="closeConfirmModal" aria-label="Tutup pengesahan">✕</button>
+      <div class="modal-body" id="confirmModalBody">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- My Bookings Drawer -->
+  <div class="drawer-backdrop" id="bookingsDrawer" hidden role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <aside class="drawer-panel">
+      <div class="drawer-header">
+        <div>
+          <h3 id="drawerTitle">Tempahan Saya</h3>
+          <p>Senarai slot yang anda tempah di pelayar ini.</p>
+        </div>
+        <button type="button" class="modal-close" id="closeDrawerBtn" aria-label="Tutup senarai tempahan">✕</button>
+      </div>
+      <div class="drawer-content" id="drawerBookingsList">
+        <!-- Populated dynamically -->
+      </div>
+    </aside>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
